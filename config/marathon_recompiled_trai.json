@@ -1,0 +1,7 @@
+{
+  "package": "marathon-recompiled-trainer",
+  "target": "Marathon Recompiled",
+  "version": "v1.9.6",
+  "arch": "x86_64",
+  "salt": "4c6148"
+}
