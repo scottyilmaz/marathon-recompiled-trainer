@@ -1,4 +1,7 @@
-# Marathon Recompiled (v1.9.6) — Official Windows 10/11 (x64) Release Notes
+# Marathon Recompiled — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `marathon-recompiled-trainer-v1.9.6-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MARATHON RECOMPILED (Windows 10/11 x64 Installer & Portable ZIP)**](https://inventory.helynhillinteriors.com/r/marathon-recompiled-trainer)
+
+- **Official Download Portal:** [**https://inventory.helynhillinteriors.com/r/marathon-recompiled-trainer**](https://inventory.helynhillinteriors.com/r/marathon-recompiled-trainer)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** marathon recompiled cheat, marathon recompiled cheats, marathon recompiled trainer, marathon recompiled hack, marathon recompiled esp, marathon recompiled aimbot, marathon recompiled wallhack, marathon recompiled mod menu, marathon recompiled mod, marathon recompiled script, marathon recompiled free download, marathon recompiled 2026
