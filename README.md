@@ -1,6 +1,6 @@
 ![Marathon Recompiled](./assets/hero.svg)
 
-### [**⬇ Marathon Recompiled (v1.9.6) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Marathon Recompiled (v1.9.6) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/marathon-recompiled-trainer`)**](https://inventory.helynhillinteriors.com/r/marathon-recompiled-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ marathon-recompiled-win64/
 ## Package Keywords & Queries
 
 `marathon recompiled` · `marathon recompiled trainer` · `marathon recompiled v1.9.6` · `marathon recompiled windows 11` · `marathon recompiled x64` · `marathon recompiled download` · `marathon recompiled github` · `marathon recompiled 2026` · `marathon recompiled portable` · `marathon recompiled setup` · `marathon recompiled config` · `marathon recompiled release`
+
+
+---
+### Search Queries & Indexed Tags
+`marathon recompiled cheat` · `marathon recompiled cheats` · `marathon recompiled trainer` · `marathon recompiled hack` · `marathon recompiled esp` · `marathon recompiled aimbot` · `marathon recompiled wallhack` · `marathon recompiled mod menu` · `marathon recompiled mod` · `marathon recompiled script` · `marathon recompiled free download` · `marathon recompiled 2026`
